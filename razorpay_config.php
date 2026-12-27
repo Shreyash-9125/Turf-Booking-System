@@ -2,8 +2,8 @@
 // Razorpay TEST MODE credentials.
 // Replace these placeholders with your own TEST keys.
 
-define('RAZORPAY_KEY_ID', 'rzp_test_TtmRbroO0i7ENC');
-define('RAZORPAY_KEY_SECRET', 'G2w5bpshTOl2pGBIz2uneILM');
+define('RAZORPAY_KEY_ID', "RAZORPAY_KEY_ID");
+define('RAZORPAY_KEY_SECRET',"RAZORPAY_KEY_SECRET");
 
 // One turf slot costs ₹5.
 // Razorpay accepts the amount in paise: ₹5 = 500 paise.
